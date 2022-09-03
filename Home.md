@@ -1,11 +1,6 @@
-<img src="https://github.com/Three-Points/dockery/blob/development/project/assets/logo.svg" alt="logo" width="80">
-
-# Dockery
-> Introducción a Contenedores y Orquestación
+### ✨ Introduction
 
 ![Docker](https://img.shields.io/badge/v20.x-ECEFF4?style=for-the-badge&logo=Docker)
-
-### ✨ Introduction
 
 The propuse of this project is create a little repository to complete the master module named Introduction to Containers and Orchestration.
 
