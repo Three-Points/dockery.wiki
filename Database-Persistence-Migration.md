@@ -1,4 +1,4 @@
-### ℹ️ Overview
+## ℹ️ Overview
 > Instalar un contenedor de la imagen `postgres`, con un volumen con nombre `db-persistance`,
 usando la versión 9.6.1 de Postgres. Tras ello, eliminar el contenedor y levantar un nuevo
 Postgres, pero con versión 9.6.2 usando el volumen anteriormente creado.
@@ -9,9 +9,9 @@ La entrega de este ejercicio debe ser un pdf compuesto por las capturas de:
 - Salida de `docker volume inspect db-persistance`
 - Logs de ambos Postgres indicando que se ha iniciado correctamente, con `docker logs <container>`
 
-### 📚 Documentation
+## 📚 Documentation
 
-**PostgreSQL v9.6.1**
+### PostgreSQL v9.6.1
 First, we create a file named as `docker-compose.yml`. In this file, we define a postgres images as part of a pool of services with respective volume named `db-persistence`.
 
 > **Note.**
@@ -57,7 +57,7 @@ We only inspect database name and Postgres version.
 
 ![db_connection_1](https://github.com/Three-Points/dockery/blob/development/project/assets/persistencia_1/db_connection_1.png)
 
-**PostgreSQL v9.6.2**
+### PostgreSQL v9.6.2
 For upgrade our Postgres version, we modify our docker compose with change version to `postgres:9.6.2`.
 
 ```yml
